@@ -1,0 +1,32 @@
+# Solana dApp Store submission template — copy to dapp-store-config.yaml
+# and fill in your own values. Do NOT commit real signing keys.
+# See https://docs.solanamobile.com/dapp-publishing/introduction
+app_name: GeckoTap
+package_name: com.geckotap_seeker
+version: 1.0.0
+category: Finance
+# Short description shown in the dApp Store listing.
+short_description: "Scan any Solana QR, audit it with CoinGecko, and tap-to-pay with NFC or Solana Pay."
+long_description: |
+  GeckoTap is a Seeker-native Solana Pay POS and token safety scanner.
+  Scan Lens audits any mint with live CoinGecko / GeckoTerminal data
+  (liquidity, volume, wash-trade forensics). NFC Pay turns a phone into
+  a QRIS-style crypto POS with live IDR/USD conversion. Pocket Radar
+  tracks trending Solana long-tail pools with real push alerts.
+  Wallet connects natively via Seeker Connect.
+website: https://rizkyrakhman23.github.io
+# Publisher wallet (Solana address that pays the listing fee).
+publisher_address: "REPLACE_WITH_YOUR_PUBLISHER_ADDRESS"
+# Icon / screenshots live in the repo under publishing/assets/ (512x512 PNG icon).
+icon: publishing/assets/icon-512.png
+screenshots:
+  - publishing/assets/screenshot-scan.png
+  - publishing/assets/screenshot-pay.png
+  - publishing/assets/screenshot-radar.png
+  - publishing/assets/screenshot-wallet.png
+# Required by the dApp Store: the app must not bundle API keys.
+# GeckoTap uses public CoinGecko endpoints by default; an optional
+# Analyst key is entered in-app and stored only in SharedPreferences.
+api_keys_bundled: false
+min_android_sdk: 26
+target_android_sdk: 37
